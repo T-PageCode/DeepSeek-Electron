@@ -1,2 +1,7 @@
 # DeepSeek-Electron
 这个是我使用Electron开发的网页版套壳DeepSeek Windows端，非官方，非官方，无病毒，纯加载DeepSeek聊天的网页并打包成EXE程序，可以查看源码证明，请放心使用。
+## 注意
+本项目 唯一的官方下载渠道 是此 GitHub 仓库的 Releases 页面。
+所有安装包均已在 Releases 页面附带 SHA256 校验码，下载后请务必核对，防止被恶意篡改。
+## 运行截图
+![软件的运行截图](show.png)
